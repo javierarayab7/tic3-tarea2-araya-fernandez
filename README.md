@@ -4,7 +4,7 @@
 
 ## Nota de integridad y alcance de esta entrega
 
-- El **dataset propio original** (2 sujetos, >=3 min/clase, capturado en la Tarea 1) se perdio junto con los modelos y salidas al entregar la Raspberry Pi al profesor. Por ello **RF1 (dataset propio) no se cumple en esta entrega** y se asume la perdida asociada.
+- El **dataset propio original** (2 sujetos, >=3 min/clase, capturado en la Tarea 1) se perdio junto con los modelos y salidas al entregar la Raspberry Pi al profesor. Se declara explícitamente que **RF1 (dataset propio) no se cumple en esta reproducción**; el digest y la PPT conservan los resultados del trabajo original.
 - El **digest IEEE y la PPT adjuntos corresponden al trabajo original** presentado el miercoles con el dataset propio (Tabla I del digest). **No fueron modificados** para esta entrega.
 - Este repositorio **reproduce el pipeline completo** (entrenamiento de 6 modelos, evaluacion aleatoria y por sujeto, exportacion a C, verificacion C/Python) usando un **dataset de terceros**, cedido con autorizacion verbal por companeros del curso. Se cita como tal y no se presenta como propio.
 - No hay acceso actual a Raspberry Pi ni ESP32-S3 (entregados). Los tiempos RPi de la tabla son los del **digest original**; los tiempos ESP32 corresponden al **codigo C generado**, ejecutado en PC via `prueba_pc`.
