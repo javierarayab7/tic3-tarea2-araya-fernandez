@@ -127,6 +127,17 @@ python evaluar_group_split.py
   - DL (CNN-GAF, LSTM, Stacking): LOSO no ejecutado por tiempo de computo; se reporta split aleatorio y se declara limitacion.
 
 
+## Inferencia en vivo (demo)
+
+La demo en vivo usó el servidor y la GUI propios:
+- `1_raspberry/inferencia/servidortarea2.py`: recibe muestras del ESP32 por socket TCP, guarda CSV y sirve predicciones.
+- `1_raspberry/inferencia/interfazbeta2.py`: GUI que muestra actividad, confianza, señal y permite elegir inferencia en RPi/ESP32 y cambiar modelo activo.
+
+Ejecución (en la Raspberry, con el ESP32 conectado a la misma red):
+```bash
+cd 1_raspberry/inferencia
+python3 servidortarea2.py
+```
 ## Notas
 
 - En Windows sin `make`, compilar con `gcc`/`clang` nativo (MinGW/LLVM-MinGW). En Linux/RPi: `cd 2_esp32/prueba_pc && make && ./prueba_pc`.
