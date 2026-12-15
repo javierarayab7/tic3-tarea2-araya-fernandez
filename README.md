@@ -63,8 +63,7 @@ ML_TIC3/
 │   │   └── salidas_deep/                  (modelos y figuras DL, .keras/.tflite)
 │   └── inferencia/
 │       ├── 04_inferencia_raspberry.py     (código, no ejecutado — sin RPi)
-│       ├── servidortarea2.py              (servidor TCP demo en vivo)
-│       └── interfazbeta2.py               (GUI demo en vivo)
+│       └── servidortarea2.py              (servidor TCP demo en vivo)
 └── 2_esp32/
     ├── requirements.txt
     ├── entrenamiento/
